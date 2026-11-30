@@ -1,12 +1,14 @@
 
 #button {
-        background-color: #4CAF50;
-        color: rgb(217, 16, 16);
+        background-color: #cbcbef;
+        color: #652011;
         padding: 10px 20px;
         border: none;
         cursor: pointer;
         border: 1px solid #000;
         border-radius: 5px;
+        height: 40px;
+        width: 100px;
     }
 
     #div {
@@ -17,12 +19,41 @@
         border-radius: 5px;
     }
 
-    .textfield {
-        padding: 5px;
+    /*.textfield {
+       /* padding: 5px;
         border: 1px solid #000;
         border-radius: 5px;
-    }
+        margin-left: 150px;*/
+
+        .textfield {
+            border: 1px solid #000;
+            border-radius: 5px;
+            width: 250px;
+        }
+
     body {
         font-family: Arial, sans-serif;
         margin: 20px;
+        background-color: aqua;
+    }
+
+    .container{
+        background-color: red;
+        width: 500px; 
+        height: 300px;
+        padding: 20px;
+        display: flex; 
+        flex-direction: column; 
+        /*gap: 10px;*/
+    }
+
+    label{
+        display: inline-block;
+        width: 120px;
+    }
+
+    .checkbox {
+        width: 20px;
+        height: 20px;
+        margin-left: 0;
     }
