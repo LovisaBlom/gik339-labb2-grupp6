@@ -6,7 +6,7 @@ const div = document.getElementById('div');
 const colorInput = document.getElementById('color');
 
 function handleInput(e) { //Rad 8-16 uppgift 5
-    console.log(e.traget);
+    console.log(e.target);
 
     const inputId = e.target.id; 
 

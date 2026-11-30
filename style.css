@@ -1,6 +1,6 @@
 
 #button {
-        background-color: #cbcbef;
+        background-color: #FFF0F3;
         color: #652011;
         padding: 10px 20px;
         border: none;
@@ -28,28 +28,28 @@
         .textfield {
             border: 1px solid #000;
             border-radius: 5px;
-            width: 250px;
+            height: 30px;
         }
 
     body {
         font-family: Arial, sans-serif;
         margin: 20px;
-        background-color: aqua;
+        background-color: #FFF0F3;
     }
 
     .container{
-        background-color: red;
-        width: 500px; 
-        height: 300px;
-        padding: 20px;
-        display: flex; 
-        flex-direction: column; 
-        /*gap: 10px;*/
+        background-color: #B76E79;
+        width: 800px; 
+        padding: 40px;
+        display: grid; 
+        grid-template-columns: 1fr 2fr;
+        gap: 15px;
+        border-radius: 10px;
+        align-items: center;
     }
 
     label{
-        display: inline-block;
-        width: 120px;
+       font-size: 20px;
     }
 
     .checkbox {
