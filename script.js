@@ -1,4 +1,4 @@
-const checkbox = document.getElementById('divStyle');
+const checkbox = document.getElementById('divStyle'); // Rad 1-4 uppgift 4
 const textfields = document.getElementsByClassName('textfield');
 const button = document.querySelector('button');
 const div = document.getElementById('div');
