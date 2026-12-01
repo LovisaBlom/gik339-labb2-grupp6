@@ -24,4 +24,5 @@ checkbox.addEventListener('change', function (){
 
 button.addEventListener('click', function(){
     div.remove();
-});
+}); 
+ 
