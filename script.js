@@ -19,8 +19,9 @@ for (let i = 0; i <textfields.length; i++){ // Rad 17-26 uppgift 6
 }
 
 checkbox.addEventListener('change', function (){
-    div.style.backgroundColor = colorInput.value; });
+    div.style.backgroundColor = colorInput.value; 
+});
 
-    button.addEventListener('click', function(){
-        div.remove();
-    });
+button.addEventListener('click', function(){
+    div.remove();
+});
