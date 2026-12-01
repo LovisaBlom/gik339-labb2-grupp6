@@ -33,6 +33,7 @@
     }
 
     .container{
+        place-self: center;
         background-color: #B76E79;
         width: 800px; 
         padding: 40px;
