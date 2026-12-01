@@ -3,7 +3,7 @@ const textfields = document.getElementsByClassName('textfield');
 const button = document.querySelector('button');
 const div = document.getElementById('div');
 
-const colorInput = document.getElementById('color');
+//const colorInput = document.getElementById('color');
 
 function handleInput(e) { //Rad 8-16 uppgift 5
     console.log(e.target);
@@ -19,8 +19,9 @@ for (let i = 0; i <textfields.length; i++){ // Rad 17-26 uppgift 6
 }
 
 checkbox.addEventListener('change', function (){
-    div.style.backgroundColor = colorInput.value; });
+    div.style.backgroundColor = textfields[0].value; 
+});
 
-    button.addEventListener('click', function(){
-        div.remove();
-    });
+button.addEventListener('click', function(){
+    div.remove();
+});
