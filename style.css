@@ -1,59 +1,59 @@
 
 #button {
-        background-color: #FFF0F3;
-        color: #652011;
-        padding: 10px 20px;
-        border: none;
-        cursor: pointer;
-        border: 1px solid #000;
-        border-radius: 5px;
-        height: 40px;
-        width: 100px;
+    background-color: #FFF0F3;
+    color: #652011;
+    padding: 10px 20px;
+    border: none;
+    cursor: pointer;
+    border: 1px solid #000;
+    border-radius: 5px;
+    height: 40px;
+    width: 100px;
 }
 
-    #div {
-        width: 300px;
-        height: 40px;
-        border: 1px solid #000;
-        margin-top: 20px;
-        border-radius: 5px;
-    }
+#div {
+    width: 300px;
+    height: 40px;
+    border: 1px solid #000;
+    margin-top: 20px;
+    border-radius: 5px;
+}
 
 
-    .textfield {
-            border: 1px solid #000;
-            border-radius: 5px;
-            height: 30px;
-    }
+.textfield {
+    border: 1px solid #000;
+    border-radius: 5px;
+    height: 30px;
+}
 
-    body {
-        font-family: Arial, sans-serif;
-        margin: 20px;
-        background-color: #FFF0F3;
-    }
+body {
+    font-family: Arial, sans-serif;
+    margin: 20px;
+    background-color: #FFF0F3;
+}
 
-    .container{
-        place-self: center;
-        background-color: #B76E79;
-        width: 800px; 
-        padding: 40px;
-        display: grid; 
-        grid-template-columns: 1fr 2fr;
-        gap: 15px;
-        border-radius: 10px;
-        align-items: center;
-    }
+.container{
+    place-self: center;
+    background-color: #B76E79;
+    width: 800px; 
+    padding: 40px;
+    display: grid; 
+    grid-template-columns: 1fr 2fr;
+    gap: 15px;
+    border-radius: 10px;
+    align-items: center;
+}
 
-    label{
-       font-size: 20px;
-    }
+label{
+    font-size: 20px;
+}
 
-    .checkbox {
-        width: 20px;
-        height: 20px;
-        margin-left: 0;
-    }
+.checkbox {
+    width: 20px;
+    height: 20px;
+    margin-left: 0;
+}
 
-    h1 {
-        place-self: center;
-    }
+h1 {
+    place-self: center;
+}
